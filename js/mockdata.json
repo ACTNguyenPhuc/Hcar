@@ -1,0 +1,541 @@
+{
+  "site": {
+    "name": "HCar",
+    "tagline": "Bảo vệ sàn xe yêu",
+    "phone": "0367.353.369",
+    "email": "hcar.vn@gmail.com",
+    "address": "Hà Nội, Việt Nam",
+    "logo": "../assets/images/logo-hcar.png",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "zalo": "https://zalo.me",
+      "youtube": "https://youtube.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "navigation": [
+    { "id": "home", "label": "Trang chủ", "url": "../index.html" },
+    { "id": "products", "label": "Sản phẩm", "url": "#products" },
+    { "id": "brands", "label": "Theo hãng xe", "url": "#brands" },
+    { "id": "about", "label": "Về chúng tôi", "url": "#about" },
+    { "id": "contact", "label": "Liên hệ", "url": "#contact" }
+  ],
+  "banners": [
+    {
+      "id": "banner-1",
+      "title": "Thảm Lót Sàn TPE Khuôn Đúc",
+      "subtitle": "Công nghệ khuôn đúc 3D cao cấp – Ôm khít từng đường nét xe",
+      "description": "Bảo vệ sàn xe toàn diện với chất liệu TPE cao cấp, không mùi, không ngấm nước, dễ vệ sinh",
+      "cta": "Khám phá ngay",
+      "ctaUrl": "#products",
+      "badge": "HOT",
+      "bgGradient": "linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%)"
+    },
+    {
+      "id": "banner-2",
+      "title": "Thảm + Rối A2 Cao Cấp",
+      "subtitle": "Bộ đôi hoàn hảo – Thảm khuôn đúc kết hợp rối A2 sang trọng",
+      "description": "Lựa chọn ưu việt cho xe SUV cao cấp, chống trơn trượt, giảm ồn tuyệt vời",
+      "cta": "Mua ngay",
+      "ctaUrl": "#products",
+      "badge": "MỚI",
+      "bgGradient": "linear-gradient(135deg, #1a0000 0%, #3d0000 50%, #1a0000 100%)"
+    },
+    {
+      "id": "banner-3",
+      "title": "Miễn Phí Vận Chuyển Toàn Quốc",
+      "subtitle": "Đặt hàng ngay – Giao hàng nhanh trong 24-48 giờ",
+      "description": "Cam kết giá tốt nhất, đổi trả 15 ngày, bảo hành online toàn quốc",
+      "cta": "Xem ưu đãi",
+      "ctaUrl": "#products",
+      "badge": "ƯU ĐÃI",
+      "bgGradient": "linear-gradient(135deg, #001a33 0%, #00264d 50%, #001a33 100%)"
+    }
+  ],
+  "features": [
+    {
+      "id": "f1",
+      "icon": "shield-check",
+      "title": "Cam Kết Giá Tốt Nhất",
+      "description": "Giá cạnh tranh nhất thị trường, bảo đảm 100%"
+    },
+    {
+      "id": "f2",
+      "icon": "truck",
+      "title": "Miễn Phí Vận Chuyển",
+      "description": "Giao hàng toàn quốc, nhanh chóng và an toàn"
+    },
+    {
+      "id": "f3",
+      "icon": "credit-card",
+      "title": "Thanh Toán Khi Nhận Hàng",
+      "description": "Kiểm tra hàng trước khi thanh toán"
+    },
+    {
+      "id": "f4",
+      "icon": "refresh-cw",
+      "title": "Đổi Trả Hàng 15 Ngày",
+      "description": "Đổi trả dễ dàng trong vòng 15 ngày"
+    },
+    {
+      "id": "f5",
+      "icon": "headphones",
+      "title": "Bảo Hành Online",
+      "description": "Hỗ trợ bảo hành online toàn quốc"
+    }
+  ],
+  "categories": [
+    { "id": "tpe-khuon-duc", "name": "Thảm TPE Khuôn Đúc", "icon": "🔲", "count": 48 },
+    { "id": "tpe-nguyen-ban", "name": "Thảm TPE Nguyên Bản", "icon": "⬛", "count": 32 },
+    { "id": "tham-roi-a2", "name": "Thảm + Rối A2", "icon": "🔳", "count": 24 },
+    { "id": "tham-co", "name": "Thảm Cốp Xe", "icon": "📦", "count": 18 },
+    { "id": "combo", "name": "Combo Tiết Kiệm", "icon": "🎁", "count": 15 }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "slug": "tham-lot-san-tpe-khuon-duc-land-cruiser-prado",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Land Cruiser Prado",
+      "shortName": "Thảm TPE Khuôn Đúc Prado",
+      "brand": "Toyota",
+      "model": "Land Cruiser Prado",
+      "years": "2012-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2500000,
+      "originalPrice": 3125000,
+      "discount": 20,
+      "rating": 4.9,
+      "reviewCount": 128,
+      "soldCount": 342,
+      "inStock": true,
+      "badge": "BÁN CHẠY",
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set1.png",
+        "../assets/images/product-tpe-khuon-prado-set2.png",
+        "../assets/images/product-tham-roi-a2-prado.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set1.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối C5", "priceAdd": 200000 },
+        { "id": "v3", "name": "Thảm TPE + Rối A2", "priceAdd": 300000 },
+        { "id": "v4", "name": "Thảm + Cốp", "priceAdd": 400000 },
+        { "id": "v5", "name": "Thảm + Rối C5 + Cốp", "priceAdd": 550000 },
+        { "id": "v6", "name": "Thảm + Rối A2 + Cốp", "priceAdd": 650000 }
+      ],
+      "yearOptions": ["2012-2017", "2018-2020", "2021-2024"],
+      "description": "Thảm lót sàn ô tô TPE KHUÔN ĐÚC CAO CẤP nhà HCar sở hữu tiêu chuẩn 5 KHÔNG:\n- KHÔNG mùi\n- KHÔNG ngấm nước\n- KHÔNG lạnh\n- KHÔNG trơn\n- KHÔNG phai màu",
+      "features": [
+        "Chất liệu TPE cao cấp, thân thiện môi trường",
+        "Khuôn đúc 3D ôm khít từng đường nét xe",
+        "Chống thấm nước tuyệt đối, dễ vệ sinh",
+        "Không mùi, an toàn cho sức khỏe",
+        "Chống trơn trượt với bề mặt gai chống trượt",
+        "Bền bỉ theo thời gian, không phai màu",
+        "Thiết kế tinh tế, nâng tầm nội thất xe"
+      ],
+      "specifications": {
+        "material": "TPE (Thermoplastic Elastomer)",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "3 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["toyota", "prado", "land-cruiser", "tpe", "khuon-duc", "3-hang-ghe"]
+    },
+    {
+      "id": "prod-002",
+      "slug": "tham-lot-san-tpe-roi-a2-land-cruiser-prado",
+      "name": "Thảm Lót Sàn Ô Tô TPE + Rối A2 Land Cruiser Prado",
+      "shortName": "Thảm + Rối A2 Prado",
+      "brand": "Toyota",
+      "model": "Land Cruiser Prado",
+      "years": "2012-2024",
+      "category": "tham-roi-a2",
+      "price": 3100000,
+      "originalPrice": 3875000,
+      "discount": 20,
+      "rating": 4.8,
+      "reviewCount": 96,
+      "soldCount": 218,
+      "inStock": true,
+      "badge": "MỚI",
+      "images": [
+        "../assets/images/product-tham-roi-a2-prado.png",
+        "../assets/images/product-tpe-khuon-prado-set1.png",
+        "../assets/images/product-tpe-khuon-prado-set2.png"
+      ],
+      "thumbnail": "../assets/images/product-tham-roi-a2-prado.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm + Rối A2", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm + Rối A2 + Cốp", "priceAdd": 350000 }
+      ],
+      "yearOptions": ["2012-2017", "2018-2020", "2021-2024"],
+      "description": "Bộ thảm lót sàn cao cấp kết hợp giữa TPE khuôn đúc và lớp rối A2 mềm mại sang trọng, mang lại trải nghiệm đẳng cấp cho chiếc xe của bạn.",
+      "features": [
+        "Kết hợp TPE khuôn đúc và rối A2 sang trọng",
+        "Lớp rối A2 siêu mềm mại, thoải mái cho hành khách",
+        "Chống thấm nước hoàn toàn",
+        "Dễ dàng tháo lắp và vệ sinh",
+        "Phù hợp khí hậu Việt Nam",
+        "Ôm khít 100% với xe"
+      ],
+      "specifications": {
+        "material": "TPE + Rối A2",
+        "thickness": "5-8mm + lớp rối",
+        "color": "Xám/Đen",
+        "rows": "3 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["toyota", "prado", "tpe", "roi-a2", "sang-trong"]
+    },
+    {
+      "id": "prod-003",
+      "slug": "tham-lot-san-tpe-khuon-duc-toyota-fortuner",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Toyota Fortuner",
+      "shortName": "Thảm TPE Fortuner",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "years": "2017-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2300000,
+      "originalPrice": 2875000,
+      "discount": 20,
+      "rating": 4.8,
+      "reviewCount": 215,
+      "soldCount": 567,
+      "inStock": true,
+      "badge": "BÁN CHẠY",
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set2.png",
+        "../assets/images/product-tpe-khuon-prado-set1.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set2.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối A2", "priceAdd": 300000 },
+        { "id": "v3", "name": "Thảm + Cốp", "priceAdd": 400000 }
+      ],
+      "yearOptions": ["2017-2020", "2021-2024"],
+      "description": "Thảm lót sàn TPE khuôn đúc cao cấp cho Toyota Fortuner, thiết kế chính xác theo từng dòng xe.",
+      "features": [
+        "Khuôn đúc chính xác cho Toyota Fortuner",
+        "Chất liệu TPE cao cấp",
+        "Chống thấm nước tuyệt đối",
+        "Không mùi, an toàn"
+      ],
+      "specifications": {
+        "material": "TPE",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "3 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["toyota", "fortuner", "tpe", "khuon-duc"]
+    },
+    {
+      "id": "prod-004",
+      "slug": "tham-lot-san-tpe-khuon-duc-mitsubishi-xpander",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Mitsubishi Xpander",
+      "shortName": "Thảm TPE Xpander",
+      "brand": "Mitsubishi",
+      "model": "Xpander",
+      "years": "2018-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2100000,
+      "originalPrice": 2625000,
+      "discount": 20,
+      "rating": 4.7,
+      "reviewCount": 183,
+      "soldCount": 445,
+      "inStock": true,
+      "badge": null,
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set1.png",
+        "../assets/images/product-tpe-khuon-prado-set2.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set1.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối C5", "priceAdd": 200000 },
+        { "id": "v3", "name": "Thảm + Cốp", "priceAdd": 350000 }
+      ],
+      "yearOptions": ["2018-2021", "2022-2024"],
+      "description": "Thảm lót sàn TPE khuôn đúc cao cấp cho Mitsubishi Xpander, bảo vệ tối ưu sàn xe của bạn.",
+      "features": [
+        "Thiết kế riêng cho Mitsubishi Xpander",
+        "Chất liệu TPE không độc hại",
+        "Giữ sạch sàn xe hiệu quả",
+        "Lắp đặt nhanh chóng"
+      ],
+      "specifications": {
+        "material": "TPE",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "3 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["mitsubishi", "xpander", "tpe", "khuon-duc"]
+    },
+    {
+      "id": "prod-005",
+      "slug": "tham-lot-san-tpe-khuon-duc-honda-crv",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Honda CR-V",
+      "shortName": "Thảm TPE Honda CR-V",
+      "brand": "Honda",
+      "model": "CR-V",
+      "years": "2017-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2100000,
+      "originalPrice": 2625000,
+      "discount": 20,
+      "rating": 4.7,
+      "reviewCount": 156,
+      "soldCount": 389,
+      "inStock": true,
+      "badge": null,
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set2.png",
+        "../assets/images/product-tpe-khuon-prado-set1.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set2.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối A2", "priceAdd": 300000 }
+      ],
+      "yearOptions": ["2017-2020", "2021-2024"],
+      "description": "Thảm lót sàn TPE khuôn đúc cho Honda CR-V, chất lượng cao cấp với giá cả hợp lý.",
+      "features": [
+        "Phù hợp hoàn hảo với Honda CR-V",
+        "Chất liệu TPE bền bỉ",
+        "Thiết kế tinh tế",
+        "Bảo hành 12 tháng"
+      ],
+      "specifications": {
+        "material": "TPE",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "2 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["honda", "crv", "tpe", "khuon-duc"]
+    },
+    {
+      "id": "prod-006",
+      "slug": "tham-lot-san-tpe-khuon-duc-kia-sportage",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Kia Sportage",
+      "shortName": "Thảm TPE Kia Sportage",
+      "brand": "Kia",
+      "model": "Sportage",
+      "years": "2021-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2300000,
+      "originalPrice": 2875000,
+      "discount": 20,
+      "rating": 4.8,
+      "reviewCount": 89,
+      "soldCount": 201,
+      "inStock": true,
+      "badge": "MỚI",
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set1.png",
+        "../assets/images/product-tham-roi-a2-prado.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set1.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối A2", "priceAdd": 300000 },
+        { "id": "v3", "name": "Thảm + Cốp", "priceAdd": 400000 }
+      ],
+      "yearOptions": ["2021-2022", "2023-2024"],
+      "description": "Thảm lót sàn TPE khuôn đúc cao cấp cho Kia Sportage thế hệ mới.",
+      "features": [
+        "Thiết kế cho Kia Sportage 2021+",
+        "Công nghệ TPE tiên tiến",
+        "Chống ồn và chống rung hiệu quả",
+        "Bảo vệ sàn xe toàn diện"
+      ],
+      "specifications": {
+        "material": "TPE",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "2 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["kia", "sportage", "tpe", "khuon-duc"]
+    },
+    {
+      "id": "prod-007",
+      "slug": "tham-lot-san-tpe-khuon-duc-hyundai-tucson",
+      "name": "Thảm Lót Sàn Ô Tô TPE Khuôn Đúc Hyundai Tucson",
+      "shortName": "Thảm TPE Hyundai Tucson",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "years": "2021-2024",
+      "category": "tpe-khuon-duc",
+      "price": 2200000,
+      "originalPrice": 2750000,
+      "discount": 20,
+      "rating": 4.7,
+      "reviewCount": 112,
+      "soldCount": 278,
+      "inStock": true,
+      "badge": null,
+      "images": [
+        "../assets/images/product-tpe-khuon-prado-set2.png",
+        "../assets/images/product-tpe-khuon-prado-set1.png"
+      ],
+      "thumbnail": "../assets/images/product-tpe-khuon-prado-set2.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm TPE Nguyên Bản", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm TPE + Rối C5", "priceAdd": 200000 }
+      ],
+      "yearOptions": ["2021-2022", "2023-2024"],
+      "description": "Thảm lót sàn TPE khuôn đúc cao cấp cho Hyundai Tucson, bảo vệ xe toàn diện.",
+      "features": [
+        "Chính xác cho từng model Tucson",
+        "Bề mặt chống trượt an toàn",
+        "Dễ vệ sinh",
+        "Chất lượng cao"
+      ],
+      "specifications": {
+        "material": "TPE",
+        "thickness": "5-8mm",
+        "color": "Đen",
+        "rows": "2 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["hyundai", "tucson", "tpe", "khuon-duc"]
+    },
+    {
+      "id": "prod-008",
+      "slug": "tham-lot-san-tpe-roi-a2-toyota-fortuner",
+      "name": "Thảm Lót Sàn Ô Tô Thảm + Rối A2 Toyota Fortuner",
+      "shortName": "Thảm + Rối A2 Fortuner",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "years": "2017-2024",
+      "category": "tham-roi-a2",
+      "price": 2800000,
+      "originalPrice": 3500000,
+      "discount": 20,
+      "rating": 4.9,
+      "reviewCount": 74,
+      "soldCount": 163,
+      "inStock": true,
+      "badge": "CAO CẤP",
+      "images": [
+        "../assets/images/product-tham-roi-a2-prado.png",
+        "../assets/images/product-tpe-khuon-prado-set1.png"
+      ],
+      "thumbnail": "../assets/images/product-tham-roi-a2-prado.png",
+      "variants": [
+        { "id": "v1", "name": "Thảm + Rối A2", "priceAdd": 0 },
+        { "id": "v2", "name": "Thảm + Rối A2 + Cốp", "priceAdd": 400000 }
+      ],
+      "yearOptions": ["2017-2020", "2021-2024"],
+      "description": "Combo thảm lót cao cấp nhất với rối A2 sang trọng cho Toyota Fortuner.",
+      "features": [
+        "Sang trọng đẳng cấp",
+        "Kết hợp hoàn hảo",
+        "Dễ vệ sinh",
+        "Bền đẹp theo thời gian"
+      ],
+      "specifications": {
+        "material": "TPE + Rối A2",
+        "thickness": "5-8mm + rối",
+        "color": "Xám/Đen",
+        "rows": "3 hàng ghế",
+        "warranty": "12 tháng"
+      },
+      "tags": ["toyota", "fortuner", "roi-a2", "cao-cap"]
+    }
+  ],
+  "brands": [
+    { "id": "toyota", "name": "Toyota", "logoColor": "#EB0A1E", "productCount": 24 },
+    { "id": "honda", "name": "Honda", "logoColor": "#CC0000", "productCount": 18 },
+    { "id": "mitsubishi", "name": "Mitsubishi", "logoColor": "#E60012", "productCount": 15 },
+    { "id": "kia", "name": "Kia", "logoColor": "#05141F", "productCount": 20 },
+    { "id": "hyundai", "name": "Hyundai", "logoColor": "#002C5F", "productCount": 22 },
+    { "id": "ford", "name": "Ford", "logoColor": "#003178", "productCount": 12 },
+    { "id": "mazda", "name": "Mazda", "logoColor": "#910000", "productCount": 16 },
+    { "id": "suzuki", "name": "Suzuki", "logoColor": "#1B5EA4", "productCount": 10 },
+    { "id": "mercedes", "name": "Mercedes", "logoColor": "#00ADEF", "productCount": 8 },
+    { "id": "bmw", "name": "BMW", "logoColor": "#0066CC", "productCount": 7 },
+    { "id": "lexus", "name": "Lexus", "logoColor": "#1A1A1A", "productCount": 6 },
+    { "id": "audi", "name": "Audi", "logoColor": "#BB0A14", "productCount": 5 }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "productId": "prod-001",
+      "author": "Nguyễn Văn Minh",
+      "rating": 5,
+      "date": "2024-11-15",
+      "content": "Sản phẩm đúng như mô tả, ôm khít xe Prado của mình 100%. Chất liệu TPE rất chắc chắn, không mùi, lắp vào là dùng được ngay. Giao hàng nhanh trong 24h. Rất hài lòng!",
+      "verified": true,
+      "helpfulCount": 42
+    },
+    {
+      "id": "r2",
+      "productId": "prod-001",
+      "author": "Trần Thị Hoa",
+      "rating": 5,
+      "date": "2024-10-28",
+      "content": "Mình mua cho Land Cruiser Prado 2021, thảm ôm khít hoàn toàn, không bị dịch chuyển khi lái xe. Chất lượng xứng đáng với giá tiền. Sẽ giới thiệu cho bạn bè.",
+      "verified": true,
+      "helpfulCount": 38
+    },
+    {
+      "id": "r3",
+      "productId": "prod-001",
+      "author": "Lê Hoàng Nam",
+      "rating": 4,
+      "date": "2024-10-10",
+      "content": "Thảm đẹp, chất liệu tốt. Giao hàng đúng hẹn. Chỉ tiếc là không có hướng dẫn lắp đặt, phải tự mày mò. Nhưng lắp xong thì ổn hết.",
+      "verified": true,
+      "helpfulCount": 15
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "author": "Anh Phúc - Hà Nội",
+      "car": "Toyota Land Cruiser Prado 2022",
+      "content": "Mua thảm cho xe Prado, chất lượng tuyệt vời, shop tư vấn nhiệt tình. Thảm ôm sát sàn xe, không bị trơn trượt. Giá hợp lý so với chất lượng.",
+      "rating": 5
+    },
+    {
+      "id": "t2",
+      "author": "Chị Lan - TP.HCM",
+      "car": "Honda CR-V 2023",
+      "content": "Lần đầu mua thảm online nhưng shop tư vấn rất chi tiết giúp chọn đúng loại. Hàng đẹp, giao nhanh, đóng gói cẩn thận. Sẽ ủng hộ shop dài dài.",
+      "rating": 5
+    },
+    {
+      "id": "t3",
+      "author": "Anh Dũng - Đà Nẵng",
+      "car": "Mitsubishi Xpander 2024",
+      "content": "Shop uy tín, sản phẩm chất lượng cao. Thảm lắp vào đẹp hơn mình mong đợi. Giao hàng đến Đà Nẵng chỉ 2 ngày. Cảm ơn shop nhiều!",
+      "rating": 5
+    }
+  ],
+  "paymentMethods": ["visa", "mastercard", "paypal", "vib", "vietcombank", "acb"],
+  "shippingPartners": ["ghn", "viettel", "mona"],
+  "promotions": [
+    {
+      "id": "promo-1",
+      "title": "Giảm 20% toàn bộ sản phẩm",
+      "description": "Áp dụng cho đơn hàng từ 2.000.000đ",
+      "code": "HCAR20",
+      "expiry": "2024-12-31"
+    },
+    {
+      "id": "promo-2",
+      "title": "Miễn phí vận chuyển",
+      "description": "Cho tất cả đơn hàng toàn quốc",
+      "code": null,
+      "expiry": null
+    }
+  ]
+}
